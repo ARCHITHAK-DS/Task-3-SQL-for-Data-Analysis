@@ -56,13 +56,13 @@ hospital-sql-analysis/
 │   ├── database creation.png
 |   ├── importing of files.png
 |   ├── table creation.png
-|   ├── section 1.png
-│   ├── section 2.png
-│   ├── section 3.png
-│   ├── section 4.png
-│   ├── section 5.png
-│   ├── section 6.png
-│   └── section 7.png
+|   ├── section 1.png   --- Q1,Q2,Q3
+│   ├── section 2.png   --- Q4,Q5,Q6
+│   ├── section 3.png   --- Q7,Q8,Q9
+│   ├── section 4.png   --- Q10,Q11,12
+│   ├── section 5.png   --- V1,V2
+│   ├── section 6.png   --- Indexes
+│   └── section 7.png   --- Bonus Query
 │
 ├── README.md
 └── hospital_analysis.sql

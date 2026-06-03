@@ -16,7 +16,7 @@ The analysis covers all core SQL concepts — SELECT, WHERE, GROUP BY, JOINs, Su
 
 ## 🗂️ Dataset
 
-**Source:** [Hospital Management Dataset — Kaggle](https://www.kaggle.com/)
+**Source:** [Hospital Management Dataset — Kaggle](https://www.kaggle.com/datasets/kanakbaghel/hospital-management-dataset?select=appointments.csv)
 
 A synthetic, multi-table dataset simulating a real hospital management system. No real patient information is included.
 
@@ -44,25 +44,28 @@ A synthetic, multi-table dataset simulating a real hospital management system. N
 ```
 hospital-sql-analysis/
 │
-├── data/
+├── Datasets/
 │   ├── patients.csv
 │   ├── doctors.csv
+|   ├── hospital_management.db
 │   ├── appointments.csv
 │   ├── treatments.csv
 │   └── billing.csv
 │
 ├── screenshots/
-│   ├── 01_select_where.png
-│   ├── 02_group_by.png
-│   ├── 03_inner_join.png
-│   ├── 04_left_join.png
-│   ├── 05_subqueries.png
-│   ├── 06_aggregates.png
-│   ├── 07_views.png
-│   └── 08_indexes.png
+│   ├── database creation.png
+|   ├── importing of files.png
+|   ├── table creation.png
+|   ├── section 1.png
+│   ├── section 2.png
+│   ├── section 3.png
+│   ├── section 4.png
+│   ├── section 5.png
+│   ├── section 6.png
+│   └── section 7.png
 │
-├── hospital_analysis.sql
-└── README.md
+├── README.md
+└── hospital_analysis.sql
 ```
 
 ---
@@ -130,12 +133,3 @@ SELECT COUNT(*) FROM patients;
 
 ---
 
-## 👩‍💻 Author
-
-**Architha**
-BSc Data Science | PSGR Krishnammal College for Women
-📅 2026
-
----
-
-*All data used in this project is synthetically generated for educational purposes. No real patient information is included.*
